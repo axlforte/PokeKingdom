@@ -1,0 +1,13 @@
+{
+  "$GMScript":"",
+  "%Name":"GuiSelectWorldMenu",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GuiSelectWorldMenu",
+  "parent":{
+    "name":"Gui",
+    "path":"folders/Scripts/Gui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"",
+  "%Name":"ComponentRenderer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ComponentRenderer",
+  "parent":{
+    "name":"General",
+    "path":"folders/Scripts/Game/Entity Components/General.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
